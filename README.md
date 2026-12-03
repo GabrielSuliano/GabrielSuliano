@@ -1,49 +1,32 @@
 # Gabriel Suliano
 
-**Back-end e Full Stack · APIs REST · Dados · Integrações**
+**Desenvolvedor Back-end e Full Stack | Node.js · PHP · JavaScript · TypeScript · SQL**
 
-Construo aplicações web conectando interfaces, serviços e bancos de dados. Meu GitHub reúne projetos autorais e estudos que mostram minha evolução em desenvolvimento, organização de software e documentação técnica.
+Desenvolvo aplicações web, APIs REST e integrações entre sistemas. Meus projetos públicos mostram organização de back-end, modelagem de bancos relacionais, autenticação, autorização e documentação técnica. Busco oportunidades em desenvolvimento back-end e full stack.
 
-[Portfólio e contato profissional](https://portfolio-gabriel-suliano.vercel.app/) · [Repositórios públicos](https://github.com/GabrielSuliano?tab=repositories)
+[Portfólio](https://portfolio-gabriel-suliano.vercel.app/) · [Projetos públicos](https://github.com/GabrielSuliano?tab=repositories)
 
-## Como trabalho
+## Competências aplicadas em projetos
 
-- **Back-end e APIs:** organização de rotas, validação de entradas, autenticação e autorização.
-- **Arquitetura e dados:** separação de responsabilidades, modelagem relacional e integração entre sistemas.
-- **Qualidade e segurança:** atenção a permissões, tratamento de erros, configuração e limites reais de cada implementação.
-- **Projetos de software:** definição de escopo, versionamento, Pull Requests e documentação de configuração, decisões e próximos passos.
+- **Back-end:** Node.js, Express, PHP, APIs REST, HTTP, JSON, validação de entradas e tratamento de erros.
+- **Dados:** SQL, MySQL, PDO, modelagem relacional, CRUD e consultas parametrizadas; integração com Supabase e Firebase/Firestore.
+- **Front-end:** JavaScript, TypeScript, React, Angular, Ionic, HTML e CSS; interfaces responsivas e consumo de APIs.
+- **Arquitetura e segurança:** MVC, separação de responsabilidades, autenticação, autorização e controle de acesso.
+- **Qualidade e colaboração:** Git, GitHub, Pull Requests, testes automatizados, documentação de APIs e configuração de ambientes.
+- **Projetos de software:** definição de escopo, organização de entregas, investigação de falhas e registro de decisões técnicas.
 
-Os READMEs descrevem o que está implementado e o que ainda precisa evoluir. Projetos acadêmicos e demonstrativos são apresentados com seu contexto, sem promessas de prontidão para produção.
+## Projetos e evidências
 
-## Tecnologias
+| Projeto | O que demonstra | Código e documentação |
+| --- | --- | --- |
+| Rame Seishin Jutsu | API Node.js/Express, MVC, painel administrativo e integração com Supabase | [Repositório](https://github.com/GabrielSuliano/Rame-Seishin-Jutsu) · [API](https://github.com/GabrielSuliano/Rame-Seishin-Jutsu/blob/main/docs/API.md) |
+| EcoPonto | Angular/Ionic, Firebase, autorização por usuário, testes de regras e transações no Firestore | [Repositório](https://github.com/GabrielSuliano/EcoPonto) |
+| Gerenciador de Projetos | PHP/PDO/MySQL, CRUD, buscas parametrizadas, controle de acesso e testes de integração | [Repositório](https://github.com/GabrielSuliano/Gerenciador--De--Projetos) |
+| Portfólio profissional | HTML/CSS/JavaScript, interface responsiva e build estático | [Repositório](https://github.com/GabrielSuliano/portfolio-gabriel-suliano) · [Site](https://portfolio-gabriel-suliano.vercel.app/) |
+| Escola Sustentável | Lógica de programação, decisões, temporizador e ranking local em JavaScript | [Repositório](https://github.com/GabrielSuliano/Jogo-Escolar) |
 
-| Utilizadas em projetos | Aplicação prática |
-| --- | --- |
-| PHP, Node.js e Express | Back-end, rotas e APIs |
-| MySQL, PDO e MySQLi | Persistência e operações com dados relacionais |
-| Supabase e Firebase | Autenticação, dados e integração de serviços |
-| JavaScript, TypeScript e React | Interfaces web e consumo de APIs |
-| Ionic, Angular e Capacitor | Projetos e atividades de desenvolvimento mobile |
-| HTML e CSS | Estrutura, apresentação e interfaces responsivas |
+## Em estudo
 
-**Em estudo:** C# e ASP.NET Core, com foco na evolução em back-end no ecossistema .NET. Essa trilha representa aprendizado atual, sem alegação de experiência profissional nessas tecnologias.
+**C#, .NET e ASP.NET Core**, com foco em orientação a objetos, construção de APIs e evolução em back-end. São tecnologias de aprendizado atual; a experiência demonstrada acima está vinculada aos projetos e suas implementações.
 
-## Projetos em destaque
-
-### [Rame Seishin Jutsu](https://github.com/GabrielSuliano/Rame-Seishin-Jutsu)
-
-Site institucional com API Node.js/Express, organização MVC, eventos, fotos e painel administrativo integrado ao Supabase. Demonstra autenticação, permissões e integração entre site, back-end e persistência.
-
-[Site público](https://rame-seishin-jutsu.vercel.app/) · [Documentação da API](https://github.com/GabrielSuliano/Rame-Seishin-Jutsu/blob/main/docs/API.md)
-
-### [Portfólio profissional](https://github.com/GabrielSuliano/portfolio-gabriel-suliano)
-
-Apresentação dos projetos em HTML, CSS e JavaScript, com filtros, detalhes navegáveis e build estático. Centraliza demonstrações, atribuições de autoria e contato.
-
-### [Escola Sustentável](https://github.com/GabrielSuliano/Jogo-Escolar)
-
-Jogo educativo em JavaScript com decisões, temporizador, pontuação e ranking local. Um projeto de escopo simples para demonstrar lógica, interação e organização de interface.
-
-## Direção profissional
-
-Quero aprofundar a construção de back-ends e soluções full stack, com APIs compreensíveis, dados bem modelados, integrações confiáveis e decisões técnicas fáceis de acompanhar.
+Os repositórios distinguem aplicações autorais, estudos e demonstrações. Seus READMEs registram configuração, escopo implementado, validações e limitações conhecidas.
